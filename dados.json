@@ -1,6 +1,6 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-11-28T15:44:15.234Z",
+  "dataExportacao": "2026-11-29T03:22:20.084Z",
   "jogadores": [
     {
       "id": 1794368145937,
@@ -41,12 +41,12 @@
     {
       "id": 1794368160428,
       "nome": "Wallace",
-      "jogos": 8,
-      "vitorias": 5,
-      "ptsGanhos": 34,
-      "ptsPerdidos": 30,
-      "pontosTotais": 1040,
-      "variacaoSemana": 145,
+      "jogos": 9,
+      "vitorias": 6,
+      "ptsGanhos": 38,
+      "ptsPerdidos": 33,
+      "pontosTotais": 1070,
+      "variacaoSemana": 175,
       "status": "ativo",
       "posAnt": 4
     },
@@ -77,12 +77,12 @@
     {
       "id": 1794368188067,
       "nome": "Babu",
-      "jogos": 15,
+      "jogos": 17,
       "vitorias": 5,
-      "ptsGanhos": 40,
-      "ptsPerdidos": 56,
-      "pontosTotais": 710,
-      "variacaoSemana": 45,
+      "ptsGanhos": 45,
+      "ptsPerdidos": 64,
+      "pontosTotais": 700,
+      "variacaoSemana": 35,
       "status": "ativo",
       "posAnt": 6
     },
@@ -243,6 +243,18 @@
       "posAnt": 19
     },
     {
+      "id": 1794368414765,
+      "nome": "Paulinho",
+      "jogos": 7,
+      "vitorias": 2,
+      "ptsGanhos": 21,
+      "ptsPerdidos": 27,
+      "pontosTotais": 65,
+      "variacaoSemana": 10,
+      "status": "ativo",
+      "posAnt": 23
+    },
+    {
       "id": 1794368344549,
       "nome": "Alan",
       "jogos": 0,
@@ -289,18 +301,6 @@
       "variacaoSemana": 0,
       "status": "ativo",
       "posAnt": 21
-    },
-    {
-      "id": 1794368414765,
-      "nome": "Paulinho",
-      "jogos": 6,
-      "vitorias": 1,
-      "ptsGanhos": 17,
-      "ptsPerdidos": 25,
-      "pontosTotais": 35,
-      "variacaoSemana": -20,
-      "status": "ativo",
-      "posAnt": 23
     },
     {
       "id": 1794368438812,
@@ -352,6 +352,30 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#57",
+      "data": "29/11",
+      "vencedor": "Paulinho",
+      "vencedorId": 1794368414765,
+      "ptsGanhos": 30,
+      "perdedor": "Babu",
+      "perdedorId": 1794368188067,
+      "ptsPerdidos": -5,
+      "placar": "4x2",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#56",
+      "data": "29/11",
+      "vencedor": "Wallace",
+      "vencedorId": 1794368160428,
+      "ptsGanhos": 30,
+      "perdedor": "Babu",
+      "perdedorId": 1794368188067,
+      "ptsPerdidos": -5,
+      "placar": "4x3",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#55",
       "data": "28/11",
@@ -1013,7 +1037,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 56,
+  "contadorJogos": 58,
   "semanaRef": "2026-11-23",
   "temporada": "2026",
   "regras": {
@@ -1059,11 +1083,11 @@
     1794368285334,
     1794368306813,
     1794368340600,
+    1794368414765,
     1794368344549,
     1794368387371,
     1794368392875,
     1794368311981,
-    1794368414765,
     1794368438812,
     1794368422237,
     1794368427648,
