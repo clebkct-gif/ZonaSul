@@ -1,16 +1,16 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-11-29T03:22:20.084Z",
+  "dataExportacao": "2026-11-29T17:11:38.013Z",
   "jogadores": [
     {
       "id": 1794368145937,
       "nome": "Abraão",
-      "jogos": 10,
+      "jogos": 11,
       "vitorias": 6,
-      "ptsGanhos": 35,
-      "ptsPerdidos": 28,
-      "pontosTotais": 1205,
-      "variacaoSemana": 50,
+      "ptsGanhos": 41,
+      "ptsPerdidos": 35,
+      "pontosTotais": 1195,
+      "variacaoSemana": 40,
       "status": "ativo",
       "posAnt": 1
     },
@@ -41,12 +41,12 @@
     {
       "id": 1794368160428,
       "nome": "Wallace",
-      "jogos": 9,
-      "vitorias": 6,
-      "ptsGanhos": 38,
-      "ptsPerdidos": 33,
-      "pontosTotais": 1070,
-      "variacaoSemana": 175,
+      "jogos": 10,
+      "vitorias": 7,
+      "ptsGanhos": 45,
+      "ptsPerdidos": 39,
+      "pontosTotais": 1120,
+      "variacaoSemana": 225,
       "status": "ativo",
       "posAnt": 4
     },
@@ -352,6 +352,18 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#58",
+      "data": "29/11",
+      "vencedor": "Wallace",
+      "vencedorId": 1794368160428,
+      "ptsGanhos": 50,
+      "perdedor": "Abraão",
+      "perdedorId": 1794368145937,
+      "ptsPerdidos": -10,
+      "placar": "7x6",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#57",
       "data": "29/11",
@@ -1037,7 +1049,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 58,
+  "contadorJogos": 59,
   "semanaRef": "2026-11-23",
   "temporada": "2026",
   "regras": {
