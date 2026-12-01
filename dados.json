@@ -1,6 +1,6 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-01T01:26:25.275Z",
+  "dataExportacao": "2026-12-01T02:35:03.665Z",
   "jogadores": [
     {
       "id": 1794368145937,
@@ -173,12 +173,12 @@
     {
       "id": 1794368259321,
       "nome": "Mateus",
-      "jogos": 10,
+      "jogos": 11,
       "vitorias": 2,
-      "ptsGanhos": 31,
-      "ptsPerdidos": 47,
-      "pontosTotais": 175,
-      "variacaoSemana": -10,
+      "ptsGanhos": 34,
+      "ptsPerdidos": 51,
+      "pontosTotais": 170,
+      "variacaoSemana": -15,
       "status": "ativo",
       "posAnt": 16
     },
@@ -193,6 +193,18 @@
       "variacaoSemana": 0,
       "status": "ativo",
       "posAnt": 15
+    },
+    {
+      "id": 1794368311981,
+      "nome": "Melissa",
+      "jogos": 9,
+      "vitorias": 4,
+      "ptsGanhos": 25,
+      "ptsPerdidos": 33,
+      "pontosTotais": 155,
+      "variacaoSemana": 30,
+      "status": "ativo",
+      "posAnt": 19
     },
     {
       "id": 1794368278952,
@@ -217,18 +229,6 @@
       "variacaoSemana": 0,
       "status": "ativo",
       "posAnt": 18
-    },
-    {
-      "id": 1794368311981,
-      "nome": "Melissa",
-      "jogos": 8,
-      "vitorias": 3,
-      "ptsGanhos": 21,
-      "ptsPerdidos": 30,
-      "pontosTotais": 125,
-      "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 19
     },
     {
       "id": 1794368306813,
@@ -352,6 +352,18 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#66",
+      "data": "30/11",
+      "vencedor": "Melissa",
+      "vencedorId": 1794368311981,
+      "ptsGanhos": 30,
+      "perdedor": "Mateus",
+      "perdedorId": 1794368259321,
+      "ptsPerdidos": -5,
+      "placar": "4x3",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#65",
       "data": "30/11",
@@ -1133,7 +1145,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 66,
+  "contadorJogos": 67,
   "semanaRef": "2026-11-30",
   "temporada": "2026",
   "regras": {
@@ -1175,9 +1187,9 @@
     1794368397498,
     1794368259321,
     1794368302491,
+    1794368311981,
     1794368278952,
     1794368285334,
-    1794368311981,
     1794368306813,
     1794368340600,
     1794368414765,
