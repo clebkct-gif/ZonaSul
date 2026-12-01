@@ -1,6 +1,6 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-01T00:26:49.380Z",
+  "dataExportacao": "2026-12-01T01:26:25.275Z",
   "jogadores": [
     {
       "id": 1794368145937,
@@ -31,9 +31,9 @@
       "nome": "Edian",
       "jogos": 10,
       "vitorias": 7,
-      "ptsGanhos": 44,
+      "ptsGanhos": 46,
       "ptsPerdidos": 32,
-      "pontosTotais": 1170,
+      "pontosTotais": 1190,
       "variacaoSemana": 0,
       "status": "ativo",
       "posAnt": 3
@@ -92,8 +92,8 @@
       "jogos": 1,
       "vitorias": 0,
       "ptsGanhos": 2,
-      "ptsPerdidos": 4,
-      "pontosTotais": 505,
+      "ptsPerdidos": 6,
+      "pontosTotais": 500,
       "variacaoSemana": 0,
       "status": "ativo",
       "posAnt": 8
@@ -993,11 +993,11 @@
       "data": "12/11",
       "vencedor": "Edian",
       "vencedorId": 1794368153255,
-      "ptsGanhos": 30,
+      "ptsGanhos": 50,
       "perdedor": "Reginaldo",
       "perdedorId": 1794368210025,
-      "ptsPerdidos": -5,
-      "placar": "4x2",
+      "ptsPerdidos": -10,
+      "placar": "6x2",
       "isSemanaAtual": false
     },
     {
