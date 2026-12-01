@@ -1,6 +1,6 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-01T02:35:03.665Z",
+  "dataExportacao": "2026-12-01T17:39:45.264Z",
   "jogadores": [
     {
       "id": 1794368145937,
@@ -11,8 +11,8 @@
       "ptsPerdidos": 36,
       "pontosTotais": 1245,
       "variacaoSemana": 50,
-      "status": "ativo",
-      "posAnt": 1
+      "posAnt": 1,
+      "status": "ativo"
     },
     {
       "id": 1794368177983,
@@ -23,8 +23,8 @@
       "ptsPerdidos": 57,
       "pontosTotais": 1235,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 2
+      "posAnt": 2,
+      "status": "ativo"
     },
     {
       "id": 1794368153255,
@@ -35,8 +35,8 @@
       "ptsPerdidos": 32,
       "pontosTotais": 1190,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 3
+      "posAnt": 3,
+      "status": "ativo"
     },
     {
       "id": 1794368160428,
@@ -47,8 +47,8 @@
       "ptsPerdidos": 39,
       "pontosTotais": 1120,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 4
+      "posAnt": 4,
+      "status": "ativo"
     },
     {
       "id": 1794368183847,
@@ -59,8 +59,8 @@
       "ptsPerdidos": 57,
       "pontosTotais": 810,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 5
+      "posAnt": 5,
+      "status": "ativo"
     },
     {
       "id": 1794368201921,
@@ -71,8 +71,8 @@
       "ptsPerdidos": 35,
       "pontosTotais": 760,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 6
+      "posAnt": 6,
+      "status": "ativo"
     },
     {
       "id": 1794368188067,
@@ -83,8 +83,8 @@
       "ptsPerdidos": 76,
       "pontosTotais": 685,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 7
+      "posAnt": 7,
+      "status": "ativo"
     },
     {
       "id": 1794368210025,
@@ -95,8 +95,8 @@
       "ptsPerdidos": 6,
       "pontosTotais": 500,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 8
+      "posAnt": 8,
+      "status": "ativo"
     },
     {
       "id": 1794368214764,
@@ -107,8 +107,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": 440,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 9
+      "posAnt": 9,
+      "status": "ativo"
     },
     {
       "id": 1794368229249,
@@ -119,8 +119,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": 385,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 10
+      "posAnt": 10,
+      "status": "ativo"
     },
     {
       "id": 1794368236819,
@@ -131,8 +131,8 @@
       "ptsPerdidos": 23,
       "pontosTotais": 315,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 11
+      "posAnt": 11,
+      "status": "ativo"
     },
     {
       "id": 1794368241309,
@@ -143,8 +143,8 @@
       "ptsPerdidos": 11,
       "pontosTotais": 310,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 12
+      "posAnt": 12,
+      "status": "ativo"
     },
     {
       "id": 1794368254277,
@@ -155,8 +155,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": 210,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 13
+      "posAnt": 13,
+      "status": "ativo"
     },
     {
       "id": 1794368397498,
@@ -167,8 +167,8 @@
       "ptsPerdidos": 10,
       "pontosTotais": 175,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 14
+      "posAnt": 14,
+      "status": "ativo"
     },
     {
       "id": 1794368259321,
@@ -179,8 +179,8 @@
       "ptsPerdidos": 51,
       "pontosTotais": 170,
       "variacaoSemana": -15,
-      "status": "ativo",
-      "posAnt": 16
+      "posAnt": 16,
+      "status": "ativo"
     },
     {
       "id": 1794368302491,
@@ -191,8 +191,8 @@
       "ptsPerdidos": 1,
       "pontosTotais": 155,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 15
+      "posAnt": 15,
+      "status": "ativo"
     },
     {
       "id": 1794368311981,
@@ -203,8 +203,8 @@
       "ptsPerdidos": 33,
       "pontosTotais": 155,
       "variacaoSemana": 30,
-      "status": "ativo",
-      "posAnt": 19
+      "posAnt": 19,
+      "status": "ativo"
     },
     {
       "id": 1794368278952,
@@ -215,8 +215,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": 150,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 17
+      "posAnt": 17,
+      "status": "ativo"
     },
     {
       "id": 1794368285334,
@@ -227,8 +227,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": 150,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 18
+      "posAnt": 18,
+      "status": "ativo"
     },
     {
       "id": 1794368306813,
@@ -239,8 +239,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": 120,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 20
+      "posAnt": 20,
+      "status": "ativo"
     },
     {
       "id": 1794368340600,
@@ -251,8 +251,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": 115,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 21
+      "posAnt": 21,
+      "status": "ativo"
     },
     {
       "id": 1794368414765,
@@ -263,8 +263,8 @@
       "ptsPerdidos": 27,
       "pontosTotais": 65,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 22
+      "posAnt": 22,
+      "status": "ativo"
     },
     {
       "id": 1794368344549,
@@ -275,8 +275,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": 60,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 23
+      "posAnt": 23,
+      "status": "ativo"
     },
     {
       "id": 1794368438812,
@@ -287,8 +287,8 @@
       "ptsPerdidos": 8,
       "pontosTotais": 55,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 26
+      "posAnt": 26,
+      "status": "ativo"
     },
     {
       "id": 1794368387371,
@@ -299,8 +299,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": 50,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 24
+      "posAnt": 24,
+      "status": "ativo"
     },
     {
       "id": 1794368392875,
@@ -311,8 +311,19 @@
       "ptsPerdidos": 0,
       "pontosTotais": 50,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 25
+      "posAnt": 25,
+      "status": "ativo"
+    },
+    {
+      "id": 1796146749977,
+      "nome": "Noel",
+      "jogos": 0,
+      "vitorias": 0,
+      "ptsGanhos": 0,
+      "ptsPerdidos": 0,
+      "pontosTotais": 0,
+      "variacaoSemana": 0,
+      "status": "ativo"
     },
     {
       "id": 1794368422237,
@@ -323,8 +334,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": -10,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 27
+      "posAnt": 27,
+      "status": "ativo"
     },
     {
       "id": 1794368427648,
@@ -335,8 +346,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": -30,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 28
+      "posAnt": 28,
+      "status": "ativo"
     },
     {
       "id": 1794368433954,
@@ -347,8 +358,8 @@
       "ptsPerdidos": 0,
       "pontosTotais": -35,
       "variacaoSemana": 0,
-      "status": "ativo",
-      "posAnt": 29
+      "posAnt": 29,
+      "status": "ativo"
     }
   ],
   "historicoJogos": [
@@ -1197,6 +1208,7 @@
     1794368438812,
     1794368387371,
     1794368392875,
+    1796146749977,
     1794368422237,
     1794368427648,
     1794368433954
