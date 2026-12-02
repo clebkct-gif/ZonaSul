@@ -1,7 +1,19 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-01T17:39:45.264Z",
+  "dataExportacao": "2026-12-02T23:45:51.308Z",
   "jogadores": [
+    {
+      "id": 1794368177983,
+      "nome": "Gabriel",
+      "jogos": 19,
+      "vitorias": 15,
+      "ptsGanhos": 97,
+      "ptsPerdidos": 65,
+      "pontosTotais": 1365,
+      "variacaoSemana": 130,
+      "posAnt": 2,
+      "status": "ativo"
+    },
     {
       "id": 1794368145937,
       "nome": "Abraão",
@@ -12,18 +24,6 @@
       "pontosTotais": 1245,
       "variacaoSemana": 50,
       "posAnt": 1,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368177983,
-      "nome": "Gabriel",
-      "jogos": 16,
-      "vitorias": 12,
-      "ptsGanhos": 81,
-      "ptsPerdidos": 57,
-      "pontosTotais": 1235,
-      "variacaoSemana": 0,
-      "posAnt": 2,
       "status": "ativo"
     },
     {
@@ -51,27 +51,27 @@
       "status": "ativo"
     },
     {
-      "id": 1794368183847,
-      "nome": "Samira",
-      "jogos": 12,
-      "vitorias": 5,
-      "ptsGanhos": 50,
-      "ptsPerdidos": 57,
-      "pontosTotais": 810,
-      "variacaoSemana": 0,
-      "posAnt": 5,
+      "id": 1794368201921,
+      "nome": "Play",
+      "jogos": 11,
+      "vitorias": 6,
+      "ptsGanhos": 47,
+      "ptsPerdidos": 45,
+      "pontosTotais": 800,
+      "variacaoSemana": 40,
+      "posAnt": 6,
       "status": "ativo"
     },
     {
-      "id": 1794368201921,
-      "nome": "Play",
-      "jogos": 9,
+      "id": 1794368183847,
+      "nome": "Samira",
+      "jogos": 15,
       "vitorias": 5,
-      "ptsGanhos": 37,
-      "ptsPerdidos": 35,
-      "pontosTotais": 760,
-      "variacaoSemana": 0,
-      "posAnt": 6,
+      "ptsGanhos": 57,
+      "ptsPerdidos": 71,
+      "pontosTotais": 790,
+      "variacaoSemana": -20,
+      "posAnt": 5,
       "status": "ativo"
     },
     {
@@ -159,6 +159,18 @@
       "status": "ativo"
     },
     {
+      "id": 1794368259321,
+      "nome": "Mateus",
+      "jogos": 13,
+      "vitorias": 3,
+      "ptsGanhos": 41,
+      "ptsPerdidos": 59,
+      "pontosTotais": 190,
+      "variacaoSemana": 5,
+      "posAnt": 16,
+      "status": "ativo"
+    },
+    {
       "id": 1794368397498,
       "nome": "Kaio",
       "jogos": 3,
@@ -168,18 +180,6 @@
       "pontosTotais": 175,
       "variacaoSemana": 0,
       "posAnt": 14,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368259321,
-      "nome": "Mateus",
-      "jogos": 11,
-      "vitorias": 2,
-      "ptsGanhos": 34,
-      "ptsPerdidos": 51,
-      "pontosTotais": 170,
-      "variacaoSemana": -15,
-      "posAnt": 16,
       "status": "ativo"
     },
     {
@@ -323,6 +323,7 @@
       "ptsPerdidos": 0,
       "pontosTotais": 0,
       "variacaoSemana": 0,
+      "posAnt": null,
       "status": "ativo"
     },
     {
@@ -363,6 +364,66 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#71",
+      "data": "02/12",
+      "vencedor": "Mateus",
+      "vencedorId": 1794368259321,
+      "ptsGanhos": 30,
+      "perdedor": "Samira",
+      "perdedorId": 1794368183847,
+      "ptsPerdidos": -5,
+      "placar": "4x2",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#70",
+      "data": "02/12",
+      "vencedor": "Gabriel",
+      "vencedorId": 1794368177983,
+      "ptsGanhos": 30,
+      "perdedor": "Samira",
+      "perdedorId": 1794368183847,
+      "ptsPerdidos": -5,
+      "placar": "4x1",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#69",
+      "data": "02/12",
+      "vencedor": "Gabriel",
+      "vencedorId": 1794368177983,
+      "ptsGanhos": 50,
+      "perdedor": "Play",
+      "perdedorId": 1794368201921,
+      "ptsPerdidos": -10,
+      "placar": "6x4",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#68",
+      "data": "02/12",
+      "vencedor": "Play",
+      "vencedorId": 1794368201921,
+      "ptsGanhos": 50,
+      "perdedor": "Samira",
+      "perdedorId": 1794368183847,
+      "ptsPerdidos": -10,
+      "placar": "6x4",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#67",
+      "data": "02/12",
+      "vencedor": "Gabriel",
+      "vencedorId": 1794368177983,
+      "ptsGanhos": 50,
+      "perdedor": "Mateus",
+      "perdedorId": 1794368259321,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#66",
       "data": "30/11",
@@ -1156,7 +1217,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 67,
+  "contadorJogos": 72,
   "semanaRef": "2026-11-30",
   "temporada": "2026",
   "regras": {
@@ -1182,12 +1243,12 @@
     }
   },
   "ordem": [
-    1794368145937,
     1794368177983,
+    1794368145937,
     1794368153255,
     1794368160428,
-    1794368183847,
     1794368201921,
+    1794368183847,
     1794368188067,
     1794368210025,
     1794368214764,
@@ -1195,8 +1256,8 @@
     1794368236819,
     1794368241309,
     1794368254277,
-    1794368397498,
     1794368259321,
+    1794368397498,
     1794368302491,
     1794368311981,
     1794368278952,
