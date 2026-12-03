@@ -1,17 +1,29 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-02T23:45:51.308Z",
+  "dataExportacao": "2026-12-03T02:14:44.916Z",
   "jogadores": [
     {
       "id": 1794368177983,
       "nome": "Gabriel",
-      "jogos": 19,
+      "jogos": 21,
       "vitorias": 15,
-      "ptsGanhos": 97,
-      "ptsPerdidos": 65,
-      "pontosTotais": 1365,
-      "variacaoSemana": 130,
+      "ptsGanhos": 103,
+      "ptsPerdidos": 77,
+      "pontosTotais": 1345,
+      "variacaoSemana": 110,
       "posAnt": 2,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368153255,
+      "nome": "Edian",
+      "jogos": 12,
+      "vitorias": 9,
+      "ptsGanhos": 56,
+      "ptsPerdidos": 38,
+      "pontosTotais": 1270,
+      "variacaoSemana": 80,
+      "posAnt": 3,
       "status": "ativo"
     },
     {
@@ -27,26 +39,14 @@
       "status": "ativo"
     },
     {
-      "id": 1794368153255,
-      "nome": "Edian",
-      "jogos": 10,
-      "vitorias": 7,
-      "ptsGanhos": 46,
-      "ptsPerdidos": 32,
-      "pontosTotais": 1190,
-      "variacaoSemana": 0,
-      "posAnt": 3,
-      "status": "ativo"
-    },
-    {
       "id": 1794368160428,
       "nome": "Wallace",
-      "jogos": 10,
+      "jogos": 12,
       "vitorias": 7,
-      "ptsGanhos": 45,
-      "ptsPerdidos": 39,
-      "pontosTotais": 1120,
-      "variacaoSemana": 0,
+      "ptsGanhos": 53,
+      "ptsPerdidos": 50,
+      "pontosTotais": 1105,
+      "variacaoSemana": -15,
       "posAnt": 4,
       "status": "ativo"
     },
@@ -147,6 +147,18 @@
       "status": "ativo"
     },
     {
+      "id": 1794368397498,
+      "nome": "Kaio",
+      "jogos": 5,
+      "vitorias": 5,
+      "ptsGanhos": 29,
+      "ptsPerdidos": 18,
+      "pontosTotais": 275,
+      "variacaoSemana": 100,
+      "posAnt": 14,
+      "status": "ativo"
+    },
+    {
       "id": 1794368254277,
       "nome": "Gil",
       "jogos": 0,
@@ -171,15 +183,15 @@
       "status": "ativo"
     },
     {
-      "id": 1794368397498,
-      "nome": "Kaio",
-      "jogos": 3,
-      "vitorias": 3,
-      "ptsGanhos": 16,
-      "ptsPerdidos": 10,
-      "pontosTotais": 175,
-      "variacaoSemana": 0,
-      "posAnt": 14,
+      "id": 1794368278952,
+      "nome": "Jenny",
+      "jogos": 1,
+      "vitorias": 1,
+      "ptsGanhos": 4,
+      "ptsPerdidos": 2,
+      "pontosTotais": 180,
+      "variacaoSemana": 30,
+      "posAnt": 17,
       "status": "ativo"
     },
     {
@@ -204,18 +216,6 @@
       "pontosTotais": 155,
       "variacaoSemana": 30,
       "posAnt": 19,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368278952,
-      "nome": "Jenny",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 150,
-      "variacaoSemana": 0,
-      "posAnt": 17,
       "status": "ativo"
     },
     {
@@ -305,12 +305,12 @@
     {
       "id": 1794368392875,
       "nome": "Normando",
-      "jogos": 0,
+      "jogos": 1,
       "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 50,
-      "variacaoSemana": 0,
+      "ptsGanhos": 2,
+      "ptsPerdidos": 4,
+      "pontosTotais": 45,
+      "variacaoSemana": -5,
       "posAnt": 25,
       "status": "ativo"
     },
@@ -364,6 +364,66 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#76",
+      "data": "02/12",
+      "vencedor": "Kaio",
+      "vencedorId": 1794368397498,
+      "ptsGanhos": 50,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#75",
+      "data": "02/12",
+      "vencedor": "Kaio",
+      "vencedorId": 1794368397498,
+      "ptsGanhos": 50,
+      "perdedor": "Wallace",
+      "perdedorId": 1794368160428,
+      "ptsPerdidos": -10,
+      "placar": "7x5",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#74",
+      "data": "02/12",
+      "vencedor": "Edian",
+      "vencedorId": 1794368153255,
+      "ptsGanhos": 50,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#73",
+      "data": "02/12",
+      "vencedor": "Jenny",
+      "vencedorId": 1794368278952,
+      "ptsGanhos": 30,
+      "perdedor": "Normando",
+      "perdedorId": 1794368392875,
+      "ptsPerdidos": -5,
+      "placar": "4x2",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#72",
+      "data": "02/12",
+      "vencedor": "Edian",
+      "vencedorId": 1794368153255,
+      "ptsGanhos": 30,
+      "perdedor": "Wallace",
+      "perdedorId": 1794368160428,
+      "ptsPerdidos": -5,
+      "placar": "4x3",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#71",
       "data": "02/12",
@@ -1217,7 +1277,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 72,
+  "contadorJogos": 77,
   "semanaRef": "2026-11-30",
   "temporada": "2026",
   "regras": {
@@ -1244,8 +1304,8 @@
   },
   "ordem": [
     1794368177983,
-    1794368145937,
     1794368153255,
+    1794368145937,
     1794368160428,
     1794368201921,
     1794368183847,
@@ -1255,12 +1315,12 @@
     1794368229249,
     1794368236819,
     1794368241309,
+    1794368397498,
     1794368254277,
     1794368259321,
-    1794368397498,
+    1794368278952,
     1794368302491,
     1794368311981,
-    1794368278952,
     1794368285334,
     1794368306813,
     1794368340600,
