@@ -1,28 +1,28 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-03T02:14:44.916Z",
+  "dataExportacao": "2026-12-03T03:44:21.580Z",
   "jogadores": [
     {
       "id": 1794368177983,
       "nome": "Gabriel",
-      "jogos": 21,
+      "jogos": 22,
       "vitorias": 15,
-      "ptsGanhos": 103,
-      "ptsPerdidos": 77,
-      "pontosTotais": 1345,
-      "variacaoSemana": 110,
+      "ptsGanhos": 105,
+      "ptsPerdidos": 81,
+      "pontosTotais": 1340,
+      "variacaoSemana": 105,
       "posAnt": 2,
       "status": "ativo"
     },
     {
       "id": 1794368153255,
       "nome": "Edian",
-      "jogos": 12,
+      "jogos": 13,
       "vitorias": 9,
-      "ptsGanhos": 56,
-      "ptsPerdidos": 38,
-      "pontosTotais": 1270,
-      "variacaoSemana": 80,
+      "ptsGanhos": 59,
+      "ptsPerdidos": 42,
+      "pontosTotais": 1265,
+      "variacaoSemana": 75,
       "posAnt": 3,
       "status": "ativo"
     },
@@ -231,6 +231,18 @@
       "status": "ativo"
     },
     {
+      "id": 1794368414765,
+      "nome": "Paulinho",
+      "jogos": 9,
+      "vitorias": 4,
+      "ptsGanhos": 29,
+      "ptsPerdidos": 32,
+      "pontosTotais": 125,
+      "variacaoSemana": 60,
+      "posAnt": 22,
+      "status": "ativo"
+    },
+    {
       "id": 1794368306813,
       "nome": "Lenon",
       "jogos": 0,
@@ -252,18 +264,6 @@
       "pontosTotais": 115,
       "variacaoSemana": 0,
       "posAnt": 21,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368414765,
-      "nome": "Paulinho",
-      "jogos": 7,
-      "vitorias": 2,
-      "ptsGanhos": 21,
-      "ptsPerdidos": 27,
-      "pontosTotais": 65,
-      "variacaoSemana": 0,
-      "posAnt": 22,
       "status": "ativo"
     },
     {
@@ -364,6 +364,30 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#78",
+      "data": "02/12",
+      "vencedor": "Paulinho",
+      "vencedorId": 1794368414765,
+      "ptsGanhos": 30,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -5,
+      "placar": "4x2",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#77",
+      "data": "02/12",
+      "vencedor": "Paulinho",
+      "vencedorId": 1794368414765,
+      "ptsGanhos": 30,
+      "perdedor": "Edian",
+      "perdedorId": 1794368153255,
+      "ptsPerdidos": -5,
+      "placar": "4x3",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#76",
       "data": "02/12",
@@ -1277,7 +1301,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 77,
+  "contadorJogos": 79,
   "semanaRef": "2026-11-30",
   "temporada": "2026",
   "regras": {
@@ -1322,9 +1346,9 @@
     1794368302491,
     1794368311981,
     1794368285334,
+    1794368414765,
     1794368306813,
     1794368340600,
-    1794368414765,
     1794368344549,
     1794368438812,
     1794368387371,
