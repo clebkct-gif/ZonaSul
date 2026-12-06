@@ -113,6 +113,25 @@ th{padding:6px 4px;font-size:11px}td{padding:6px 4px;font-size:14.5px}
 .match.mine{box-shadow:inset 3px 0 0 var(--gold);padding-left:9px;background:linear-gradient(90deg,#f4d27a14,transparent);border-radius:8px}
 .wk-det{margin-top:12px}.wk-det summary{cursor:pointer;color:var(--muted)}
 .mes-row small{opacity:.8}
+/* ===== Classificação v22: tela cheia, sem bordas, fontes mais leves ===== */
+@media(max-width:780px){
+#view-ranking>.card{margin:0 -6px;padding:0;border:0;border-radius:0;box-shadow:none;background:none}
+#view-ranking .card-head{margin:0;padding:6px 10px 8px;gap:8px;flex-wrap:nowrap;align-items:center}
+#view-ranking .card-head h2{font-size:15px;line-height:1.15;white-space:nowrap}
+#view-ranking .card-head .muted{font-size:10.5px;line-height:1.2;flex:1;min-width:0}
+#view-ranking .card-head .btn{padding:5px 9px;font-size:12px;line-height:1.2;white-space:nowrap;flex:none}
+#view-ranking .table-wrap{margin:0;padding:0}
+#view-ranking table{min-width:0;width:100%}
+#view-ranking th{font-size:9.5px;letter-spacing:.08em;padding:7px 3px}
+#rankingTable td{font-size:13px;padding:6px 3px;border-bottom:0}
+#rankingTable td.sem-cell{font-size:12.5px;white-space:nowrap}
+#view-ranking .table-wrap th:nth-child(1),#rankingTable tr[data-player] td:nth-child(1){width:42px;min-width:42px;max-width:42px}
+#view-ranking .table-wrap th:nth-child(2),#rankingTable tr[data-player] td:nth-child(2){left:42px}
+#rankingTable .pl-name{min-width:92px;padding-left:4px}
+#rankingTable .pb{min-width:24px;font-size:13px;padding:1px 4px}
+#rankingTable .medal{font-size:13px;margin-right:2px}
+#rankingTable .mvr{font-size:9px;margin-left:3px}
+}
 </style>
 </head>
 <body>
