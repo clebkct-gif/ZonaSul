@@ -1,6 +1,6 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-06T02:19:56.046Z",
+  "dataExportacao": "2026-12-06T10:41:37.696Z",
   "jogadores": [
     {
       "id": 1794368177983,
@@ -53,12 +53,12 @@
     {
       "id": 1794368201921,
       "nome": "Play",
-      "jogos": 12,
-      "vitorias": 6,
-      "ptsGanhos": 50,
-      "ptsPerdidos": 51,
-      "pontosTotais": 790,
-      "variacaoSemana": 30,
+      "jogos": 13,
+      "vitorias": 7,
+      "ptsGanhos": 56,
+      "ptsPerdidos": 55,
+      "pontosTotais": 840,
+      "variacaoSemana": 80,
       "posAnt": 6,
       "status": "ativo"
     },
@@ -207,18 +207,6 @@
       "status": "ativo"
     },
     {
-      "id": 1794368302491,
-      "nome": "Sandro",
-      "jogos": 2,
-      "vitorias": 1,
-      "ptsGanhos": 5,
-      "ptsPerdidos": 5,
-      "pontosTotais": 150,
-      "variacaoSemana": -5,
-      "posAnt": 15,
-      "status": "ativo"
-    },
-    {
       "id": 1794368285334,
       "nome": "Joaquim",
       "jogos": 0,
@@ -228,6 +216,18 @@
       "pontosTotais": 150,
       "variacaoSemana": 0,
       "posAnt": 18,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368302491,
+      "nome": "Sandro",
+      "jogos": 3,
+      "vitorias": 1,
+      "ptsGanhos": 9,
+      "ptsPerdidos": 11,
+      "pontosTotais": 140,
+      "variacaoSemana": -15,
+      "posAnt": 15,
       "status": "ativo"
     },
     {
@@ -364,6 +364,18 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#82",
+      "data": "06/12",
+      "vencedor": "Play",
+      "vencedorId": 1794368201921,
+      "ptsGanhos": 50,
+      "perdedor": "Sandro",
+      "perdedorId": 1794368302491,
+      "ptsPerdidos": -10,
+      "placar": "6x4",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#81",
       "data": "05/12",
@@ -1337,7 +1349,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 82,
+  "contadorJogos": 83,
   "semanaRef": "2026-11-30",
   "temporada": "2026",
   "regras": {
@@ -1380,8 +1392,8 @@
     1794368259321,
     1794368278952,
     1794368311981,
-    1794368302491,
     1794368285334,
+    1794368302491,
     1794368414765,
     1794368306813,
     1794368340600,
