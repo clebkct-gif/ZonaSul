@@ -1,19 +1,7 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-08T16:43:46.742Z",
+  "dataExportacao": "2026-12-08T17:45:59.212Z",
   "jogadores": [
-    {
-      "id": 1794368145937,
-      "nome": "Abraão",
-      "jogos": 15,
-      "vitorias": 10,
-      "ptsGanhos": 63,
-      "ptsPerdidos": 44,
-      "pontosTotais": 1375,
-      "variacaoSemana": 50,
-      "posAnt": 2,
-      "status": "ativo"
-    },
     {
       "id": 1794368177983,
       "nome": "Gabriel",
@@ -24,6 +12,18 @@
       "pontosTotais": 1370,
       "variacaoSemana": 0,
       "posAnt": 1,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368145937,
+      "nome": "Abraão",
+      "jogos": 16,
+      "vitorias": 10,
+      "ptsGanhos": 63,
+      "ptsPerdidos": 48,
+      "pontosTotais": 1370,
+      "variacaoSemana": 45,
+      "posAnt": 2,
       "status": "ativo"
     },
     {
@@ -101,12 +101,12 @@
     {
       "id": 1794368214764,
       "nome": "Bruno",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
+      "jogos": 1,
+      "vitorias": 1,
+      "ptsGanhos": 4,
       "ptsPerdidos": 0,
-      "pontosTotais": 440,
-      "variacaoSemana": 0,
+      "pontosTotais": 470,
+      "variacaoSemana": 30,
       "posAnt": 9,
       "status": "ativo"
     },
@@ -364,6 +364,18 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#83",
+      "data": "08/12",
+      "vencedor": "Bruno",
+      "vencedorId": 1794368214764,
+      "ptsGanhos": 30,
+      "perdedor": "Abraão",
+      "perdedorId": 1794368145937,
+      "ptsPerdidos": -5,
+      "placar": "4x0",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#82",
       "data": "08/12",
@@ -1349,7 +1361,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 83,
+  "contadorJogos": 84,
   "semanaRef": "2026-12-07",
   "temporada": "2026",
   "regras": {
@@ -1375,8 +1387,8 @@
     }
   },
   "ordem": [
-    1794368145937,
     1794368177983,
+    1794368145937,
     1794368153255,
     1794368160428,
     1794368201921,
