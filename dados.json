@@ -1,29 +1,41 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-08T17:45:59.212Z",
+  "dataExportacao": "2026-12-10T13:43:48.942Z",
   "jogadores": [
+    {
+      "id": 1794368145937,
+      "nome": "Abraão",
+      "jogos": 17,
+      "vitorias": 10,
+      "ptsGanhos": 64,
+      "ptsPerdidos": 52,
+      "pontosTotais": 1365,
+      "variacaoSemana": 40,
+      "posAnt": 2,
+      "status": "ativo"
+    },
     {
       "id": 1794368177983,
       "nome": "Gabriel",
-      "jogos": 23,
+      "jogos": 25,
       "vitorias": 16,
-      "ptsGanhos": 109,
-      "ptsPerdidos": 83,
-      "pontosTotais": 1370,
-      "variacaoSemana": 0,
+      "ptsGanhos": 121,
+      "ptsPerdidos": 97,
+      "pontosTotais": 1350,
+      "variacaoSemana": -20,
       "posAnt": 1,
       "status": "ativo"
     },
     {
-      "id": 1794368145937,
-      "nome": "Abraão",
+      "id": 1794368160428,
+      "nome": "Wallace",
       "jogos": 16,
-      "vitorias": 10,
-      "ptsGanhos": 63,
-      "ptsPerdidos": 48,
-      "pontosTotais": 1370,
-      "variacaoSemana": 45,
-      "posAnt": 2,
+      "vitorias": 11,
+      "ptsGanhos": 75,
+      "ptsPerdidos": 59,
+      "pontosTotais": 1285,
+      "variacaoSemana": 180,
+      "posAnt": 4,
       "status": "ativo"
     },
     {
@@ -39,38 +51,26 @@
       "status": "ativo"
     },
     {
-      "id": 1794368160428,
-      "nome": "Wallace",
-      "jogos": 12,
-      "vitorias": 7,
-      "ptsGanhos": 53,
-      "ptsPerdidos": 50,
-      "pontosTotais": 1105,
-      "variacaoSemana": 0,
-      "posAnt": 4,
-      "status": "ativo"
-    },
-    {
       "id": 1794368201921,
       "nome": "Play",
-      "jogos": 12,
-      "vitorias": 6,
-      "ptsGanhos": 50,
-      "ptsPerdidos": 51,
-      "pontosTotais": 790,
-      "variacaoSemana": 0,
+      "jogos": 14,
+      "vitorias": 8,
+      "ptsGanhos": 63,
+      "ptsPerdidos": 61,
+      "pontosTotais": 890,
+      "variacaoSemana": 100,
       "posAnt": 5,
       "status": "ativo"
     },
     {
       "id": 1794368183847,
       "nome": "Samira",
-      "jogos": 16,
-      "vitorias": 5,
-      "ptsGanhos": 61,
-      "ptsPerdidos": 77,
-      "pontosTotais": 780,
-      "variacaoSemana": -10,
+      "jogos": 19,
+      "vitorias": 6,
+      "ptsGanhos": 72,
+      "ptsPerdidos": 95,
+      "pontosTotais": 810,
+      "variacaoSemana": 20,
       "posAnt": 5,
       "status": "ativo"
     },
@@ -87,6 +87,18 @@
       "status": "ativo"
     },
     {
+      "id": 1794368214764,
+      "nome": "Bruno",
+      "jogos": 2,
+      "vitorias": 2,
+      "ptsGanhos": 10,
+      "ptsPerdidos": 0,
+      "pontosTotais": 520,
+      "variacaoSemana": 80,
+      "posAnt": 9,
+      "status": "ativo"
+    },
+    {
       "id": 1794368210025,
       "nome": "Reginaldo",
       "jogos": 1,
@@ -96,18 +108,6 @@
       "pontosTotais": 500,
       "variacaoSemana": 0,
       "posAnt": 8,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368214764,
-      "nome": "Bruno",
-      "jogos": 1,
-      "vitorias": 1,
-      "ptsGanhos": 4,
-      "ptsPerdidos": 0,
-      "pontosTotais": 470,
-      "variacaoSemana": 30,
-      "posAnt": 9,
       "status": "ativo"
     },
     {
@@ -149,12 +149,12 @@
     {
       "id": 1794368397498,
       "nome": "Kaio",
-      "jogos": 5,
+      "jogos": 6,
       "vitorias": 5,
-      "ptsGanhos": 29,
-      "ptsPerdidos": 18,
-      "pontosTotais": 275,
-      "variacaoSemana": 0,
+      "ptsGanhos": 30,
+      "ptsPerdidos": 24,
+      "pontosTotais": 265,
+      "variacaoSemana": -10,
       "posAnt": 13,
       "status": "ativo"
     },
@@ -171,18 +171,6 @@
       "status": "ativo"
     },
     {
-      "id": 1794368259321,
-      "nome": "Mateus",
-      "jogos": 13,
-      "vitorias": 3,
-      "ptsGanhos": 41,
-      "ptsPerdidos": 59,
-      "pontosTotais": 190,
-      "variacaoSemana": 0,
-      "posAnt": 15,
-      "status": "ativo"
-    },
-    {
       "id": 1794368278952,
       "nome": "Jenny",
       "jogos": 1,
@@ -192,6 +180,18 @@
       "pontosTotais": 180,
       "variacaoSemana": 0,
       "posAnt": 16,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368259321,
+      "nome": "Mateus",
+      "jogos": 14,
+      "vitorias": 3,
+      "ptsGanhos": 44,
+      "ptsPerdidos": 65,
+      "pontosTotais": 180,
+      "variacaoSemana": -10,
+      "posAnt": 15,
       "status": "ativo"
     },
     {
@@ -243,18 +243,6 @@
       "status": "ativo"
     },
     {
-      "id": 1794368306813,
-      "nome": "Lenon",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 120,
-      "variacaoSemana": 0,
-      "posAnt": 21,
-      "status": "ativo"
-    },
-    {
       "id": 1794368340600,
       "nome": "Jailson",
       "jogos": 0,
@@ -264,6 +252,18 @@
       "pontosTotais": 115,
       "variacaoSemana": 0,
       "posAnt": 22,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368306813,
+      "nome": "Lenon",
+      "jogos": 1,
+      "vitorias": 0,
+      "ptsGanhos": 4,
+      "ptsPerdidos": 6,
+      "pontosTotais": 110,
+      "variacaoSemana": -10,
+      "posAnt": 21,
       "status": "ativo"
     },
     {
@@ -364,6 +364,102 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#91",
+      "data": "10/12",
+      "vencedor": "Wallace",
+      "vencedorId": 1794368160428,
+      "ptsGanhos": 30,
+      "perdedor": "Abraão",
+      "perdedorId": 1794368145937,
+      "ptsPerdidos": -5,
+      "placar": "4x1",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#90",
+      "data": "10/12",
+      "vencedor": "Wallace",
+      "vencedorId": 1794368160428,
+      "ptsGanhos": 50,
+      "perdedor": "Mateus",
+      "perdedorId": 1794368259321,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#89",
+      "data": "10/12",
+      "vencedor": "Play",
+      "vencedorId": 1794368201921,
+      "ptsGanhos": 50,
+      "perdedor": "Samira",
+      "perdedorId": 1794368183847,
+      "ptsPerdidos": -10,
+      "placar": "6x4",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#88",
+      "data": "10/12",
+      "vencedor": "Wallace",
+      "vencedorId": 1794368160428,
+      "ptsGanhos": 50,
+      "perdedor": "Lenon",
+      "perdedorId": 1794368306813,
+      "ptsPerdidos": -10,
+      "placar": "6x4",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#87",
+      "data": "10/12",
+      "vencedor": "Wallace",
+      "vencedorId": 1794368160428,
+      "ptsGanhos": 50,
+      "perdedor": "Kaio",
+      "perdedorId": 1794368397498,
+      "ptsPerdidos": -10,
+      "placar": "6x1",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#86",
+      "data": "10/12",
+      "vencedor": "Samira",
+      "vencedorId": 1794368183847,
+      "ptsGanhos": 50,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -10,
+      "placar": "7x6",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#85",
+      "data": "10/12",
+      "vencedor": "Play",
+      "vencedorId": 1794368201921,
+      "ptsGanhos": 50,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -10,
+      "placar": "7x6",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#84",
+      "data": "10/12",
+      "vencedor": "Bruno",
+      "vencedorId": 1794368214764,
+      "ptsGanhos": 50,
+      "perdedor": "Samira",
+      "perdedorId": 1794368183847,
+      "ptsPerdidos": -10,
+      "placar": "6x0",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#83",
       "data": "08/12",
@@ -1361,7 +1457,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 84,
+  "contadorJogos": 92,
   "semanaRef": "2026-12-07",
   "temporada": "2026",
   "regras": {
@@ -1387,28 +1483,28 @@
     }
   },
   "ordem": [
-    1794368177983,
     1794368145937,
-    1794368153255,
+    1794368177983,
     1794368160428,
+    1794368153255,
     1794368201921,
     1794368183847,
     1794368188067,
-    1794368210025,
     1794368214764,
+    1794368210025,
     1794368229249,
     1794368236819,
     1794368241309,
     1794368397498,
     1794368254277,
-    1794368259321,
     1794368278952,
+    1794368259321,
     1794368311981,
     1794368302491,
     1794368285334,
     1794368414765,
-    1794368306813,
     1794368340600,
+    1794368306813,
     1794368344549,
     1794368438812,
     1794368387371,
