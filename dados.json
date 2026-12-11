@@ -1,16 +1,16 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-10T19:14:38.164Z",
+  "dataExportacao": "2026-12-11T10:40:05.188Z",
   "jogadores": [
     {
       "id": 1794368145937,
       "nome": "Abraão",
-      "jogos": 18,
-      "vitorias": 11,
-      "ptsGanhos": 70,
-      "ptsPerdidos": 53,
-      "pontosTotais": 1415,
-      "variacaoSemana": 90,
+      "jogos": 19,
+      "vitorias": 12,
+      "ptsGanhos": 76,
+      "ptsPerdidos": 57,
+      "pontosTotais": 1465,
+      "variacaoSemana": 140,
       "posAnt": 2,
       "status": "ativo"
     },
@@ -29,12 +29,12 @@
     {
       "id": 1794368160428,
       "nome": "Wallace",
-      "jogos": 16,
-      "vitorias": 11,
-      "ptsGanhos": 75,
-      "ptsPerdidos": 59,
-      "pontosTotais": 1285,
-      "variacaoSemana": 180,
+      "jogos": 17,
+      "vitorias": 12,
+      "ptsGanhos": 81,
+      "ptsPerdidos": 61,
+      "pontosTotais": 1335,
+      "variacaoSemana": 230,
       "posAnt": 4,
       "status": "ativo"
     },
@@ -207,18 +207,6 @@
       "status": "ativo"
     },
     {
-      "id": 1794368302491,
-      "nome": "Sandro",
-      "jogos": 2,
-      "vitorias": 1,
-      "ptsGanhos": 5,
-      "ptsPerdidos": 5,
-      "pontosTotais": 150,
-      "variacaoSemana": 0,
-      "posAnt": 18,
-      "status": "ativo"
-    },
-    {
       "id": 1794368285334,
       "nome": "Joaquim",
       "jogos": 0,
@@ -227,6 +215,18 @@
       "ptsPerdidos": 0,
       "pontosTotais": 150,
       "variacaoSemana": 0,
+      "posAnt": 18,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368302491,
+      "nome": "Sandro",
+      "jogos": 4,
+      "vitorias": 1,
+      "ptsGanhos": 11,
+      "ptsPerdidos": 17,
+      "pontosTotais": 130,
+      "variacaoSemana": -20,
       "posAnt": 18,
       "status": "ativo"
     },
@@ -364,6 +364,30 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#94",
+      "data": "10/12",
+      "vencedor": "Abraão",
+      "vencedorId": 1794368145937,
+      "ptsGanhos": 50,
+      "perdedor": "Sandro",
+      "perdedorId": 1794368302491,
+      "ptsPerdidos": -10,
+      "placar": "6x4",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#93",
+      "data": "10/12",
+      "vencedor": "Wallace",
+      "vencedorId": 1794368160428,
+      "ptsGanhos": 50,
+      "perdedor": "Sandro",
+      "perdedorId": 1794368302491,
+      "ptsPerdidos": -10,
+      "placar": "6x2",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#92",
       "data": "10/12",
@@ -1469,7 +1493,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 93,
+  "contadorJogos": 95,
   "semanaRef": "2026-12-07",
   "temporada": "2026",
   "regras": {
@@ -1512,8 +1536,8 @@
     1794368278952,
     1794368259321,
     1794368311981,
-    1794368302491,
     1794368285334,
+    1794368302491,
     1794368414765,
     1794368340600,
     1794368306813,
