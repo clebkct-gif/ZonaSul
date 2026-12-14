@@ -1,28 +1,16 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-11T10:40:05.188Z",
+  "dataExportacao": "2026-12-14T14:59:13.675Z",
   "jogadores": [
     {
       "id": 1794368145937,
       "nome": "Abraão",
-      "jogos": 19,
-      "vitorias": 12,
-      "ptsGanhos": 76,
-      "ptsPerdidos": 57,
-      "pontosTotais": 1465,
-      "variacaoSemana": 140,
-      "posAnt": 2,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368177983,
-      "nome": "Gabriel",
-      "jogos": 25,
-      "vitorias": 16,
-      "ptsGanhos": 121,
-      "ptsPerdidos": 97,
-      "pontosTotais": 1350,
-      "variacaoSemana": -20,
+      "jogos": 21,
+      "vitorias": 14,
+      "ptsGanhos": 86,
+      "ptsPerdidos": 62,
+      "pontosTotais": 1545,
+      "variacaoSemana": 0,
       "posAnt": 1,
       "status": "ativo"
     },
@@ -34,8 +22,20 @@
       "ptsGanhos": 81,
       "ptsPerdidos": 61,
       "pontosTotais": 1335,
-      "variacaoSemana": 230,
-      "posAnt": 4,
+      "variacaoSemana": 0,
+      "posAnt": 3,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368177983,
+      "nome": "Gabriel",
+      "jogos": 27,
+      "vitorias": 16,
+      "ptsGanhos": 128,
+      "ptsPerdidos": 109,
+      "pontosTotais": 1330,
+      "variacaoSemana": 0,
+      "posAnt": 2,
       "status": "ativo"
     },
     {
@@ -47,7 +47,7 @@
       "ptsPerdidos": 42,
       "pontosTotais": 1265,
       "variacaoSemana": 0,
-      "posAnt": 3,
+      "posAnt": 4,
       "status": "ativo"
     },
     {
@@ -58,7 +58,7 @@
       "ptsGanhos": 63,
       "ptsPerdidos": 61,
       "pontosTotais": 890,
-      "variacaoSemana": 100,
+      "variacaoSemana": 0,
       "posAnt": 5,
       "status": "ativo"
     },
@@ -70,8 +70,8 @@
       "ptsGanhos": 72,
       "ptsPerdidos": 95,
       "pontosTotais": 810,
-      "variacaoSemana": 20,
-      "posAnt": 5,
+      "variacaoSemana": 0,
+      "posAnt": 6,
       "status": "ativo"
     },
     {
@@ -94,8 +94,8 @@
       "ptsGanhos": 10,
       "ptsPerdidos": 0,
       "pontosTotais": 520,
-      "variacaoSemana": 80,
-      "posAnt": 9,
+      "variacaoSemana": 0,
+      "posAnt": 8,
       "status": "ativo"
     },
     {
@@ -107,7 +107,7 @@
       "ptsPerdidos": 6,
       "pontosTotais": 500,
       "variacaoSemana": 0,
-      "posAnt": 8,
+      "posAnt": 9,
       "status": "ativo"
     },
     {
@@ -154,7 +154,7 @@
       "ptsGanhos": 30,
       "ptsPerdidos": 24,
       "pontosTotais": 265,
-      "variacaoSemana": -10,
+      "variacaoSemana": 0,
       "posAnt": 13,
       "status": "ativo"
     },
@@ -179,7 +179,19 @@
       "ptsPerdidos": 2,
       "pontosTotais": 180,
       "variacaoSemana": 0,
-      "posAnt": 16,
+      "posAnt": 15,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368302491,
+      "nome": "Sandro",
+      "jogos": 5,
+      "vitorias": 2,
+      "ptsGanhos": 17,
+      "ptsPerdidos": 21,
+      "pontosTotais": 180,
+      "variacaoSemana": 0,
+      "posAnt": 19,
       "status": "ativo"
     },
     {
@@ -190,8 +202,8 @@
       "ptsGanhos": 45,
       "ptsPerdidos": 71,
       "pontosTotais": 170,
-      "variacaoSemana": -20,
-      "posAnt": 15,
+      "variacaoSemana": 0,
+      "posAnt": 16,
       "status": "ativo"
     },
     {
@@ -219,18 +231,6 @@
       "status": "ativo"
     },
     {
-      "id": 1794368302491,
-      "nome": "Sandro",
-      "jogos": 4,
-      "vitorias": 1,
-      "ptsGanhos": 11,
-      "ptsPerdidos": 17,
-      "pontosTotais": 130,
-      "variacaoSemana": -20,
-      "posAnt": 18,
-      "status": "ativo"
-    },
-    {
       "id": 1794368414765,
       "nome": "Paulinho",
       "jogos": 9,
@@ -251,7 +251,7 @@
       "ptsPerdidos": 0,
       "pontosTotais": 115,
       "variacaoSemana": 0,
-      "posAnt": 22,
+      "posAnt": 21,
       "status": "ativo"
     },
     {
@@ -262,8 +262,8 @@
       "ptsGanhos": 4,
       "ptsPerdidos": 6,
       "pontosTotais": 110,
-      "variacaoSemana": -10,
-      "posAnt": 21,
+      "variacaoSemana": 0,
+      "posAnt": 22,
       "status": "ativo"
     },
     {
@@ -281,11 +281,11 @@
     {
       "id": 1794368438812,
       "nome": "Diego",
-      "jogos": 3,
+      "jogos": 4,
       "vitorias": 2,
-      "ptsGanhos": 11,
-      "ptsPerdidos": 8,
-      "pontosTotais": 55,
+      "ptsGanhos": 13,
+      "ptsPerdidos": 12,
+      "pontosTotais": 50,
       "variacaoSemana": 0,
       "posAnt": 24,
       "status": "ativo"
@@ -365,6 +365,42 @@
   ],
   "historicoJogos": [
     {
+      "idJogo": "#97",
+      "data": "13/12",
+      "vencedor": "Sandro",
+      "vencedorId": 1794368302491,
+      "ptsGanhos": 50,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -10,
+      "placar": "6x4",
+      "isSemanaAtual": false
+    },
+    {
+      "idJogo": "#96",
+      "data": "13/12",
+      "vencedor": "Abraão",
+      "vencedorId": 1794368145937,
+      "ptsGanhos": 30,
+      "perdedor": "Diego",
+      "perdedorId": 1794368438812,
+      "ptsPerdidos": -5,
+      "placar": "4x2",
+      "isSemanaAtual": false
+    },
+    {
+      "idJogo": "#95",
+      "data": "13/12",
+      "vencedor": "Abraão",
+      "vencedorId": 1794368145937,
+      "ptsGanhos": 50,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": false
+    },
+    {
       "idJogo": "#94",
       "data": "10/12",
       "vencedor": "Abraão",
@@ -374,7 +410,7 @@
       "perdedorId": 1794368302491,
       "ptsPerdidos": -10,
       "placar": "6x4",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#93",
@@ -386,7 +422,7 @@
       "perdedorId": 1794368302491,
       "ptsPerdidos": -10,
       "placar": "6x2",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#92",
@@ -398,7 +434,7 @@
       "perdedorId": 1794368259321,
       "ptsPerdidos": -10,
       "placar": "6x1",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#91",
@@ -410,7 +446,7 @@
       "perdedorId": 1794368145937,
       "ptsPerdidos": -5,
       "placar": "4x1",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#90",
@@ -422,7 +458,7 @@
       "perdedorId": 1794368259321,
       "ptsPerdidos": -10,
       "placar": "6x3",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#89",
@@ -434,7 +470,7 @@
       "perdedorId": 1794368183847,
       "ptsPerdidos": -10,
       "placar": "6x4",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#88",
@@ -446,7 +482,7 @@
       "perdedorId": 1794368306813,
       "ptsPerdidos": -10,
       "placar": "6x4",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#87",
@@ -458,7 +494,7 @@
       "perdedorId": 1794368397498,
       "ptsPerdidos": -10,
       "placar": "6x1",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#86",
@@ -470,7 +506,7 @@
       "perdedorId": 1794368177983,
       "ptsPerdidos": -10,
       "placar": "7x6",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#85",
@@ -482,7 +518,7 @@
       "perdedorId": 1794368177983,
       "ptsPerdidos": -10,
       "placar": "7x6",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#84",
@@ -494,7 +530,7 @@
       "perdedorId": 1794368183847,
       "ptsPerdidos": -10,
       "placar": "6x0",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#83",
@@ -506,7 +542,7 @@
       "perdedorId": 1794368145937,
       "ptsPerdidos": -5,
       "placar": "4x0",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#82",
@@ -518,7 +554,7 @@
       "perdedorId": 1794368183847,
       "ptsPerdidos": -10,
       "placar": "6x4",
-      "isSemanaAtual": true
+      "isSemanaAtual": false
     },
     {
       "idJogo": "#81",
@@ -1493,8 +1529,8 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 95,
-  "semanaRef": "2026-12-07",
+  "contadorJogos": 98,
+  "semanaRef": "2026-12-14",
   "temporada": "2026",
   "regras": {
     "3": {
@@ -1520,8 +1556,8 @@
   },
   "ordem": [
     1794368145937,
-    1794368177983,
     1794368160428,
+    1794368177983,
     1794368153255,
     1794368201921,
     1794368183847,
@@ -1534,10 +1570,10 @@
     1794368397498,
     1794368254277,
     1794368278952,
+    1794368302491,
     1794368259321,
     1794368311981,
     1794368285334,
-    1794368302491,
     1794368414765,
     1794368340600,
     1794368306813,
@@ -1574,6 +1610,12 @@
       "id": 1794368177983,
       "nome": "Gabriel",
       "pts": 135
+    },
+    {
+      "semana": "2026-12-07",
+      "id": 1794368160428,
+      "nome": "Wallace",
+      "pts": 230
     }
   ],
   "historicoPosicoes": [
@@ -1704,6 +1746,41 @@
         "1794368414765": 20,
         "1794368306813": 21,
         "1794368340600": 22,
+        "1794368344549": 23,
+        "1794368438812": 24,
+        "1794368387371": 25,
+        "1794368392875": 26,
+        "1796146749977": 27,
+        "1794368422237": 28,
+        "1794368433954": 29,
+        "1794368427648": 30
+      }
+    },
+    {
+      "semana": "2026-12-07",
+      "posicoes": {
+        "1794368145937": 1,
+        "1794368177983": 2,
+        "1794368160428": 3,
+        "1794368153255": 4,
+        "1794368201921": 5,
+        "1794368183847": 6,
+        "1794368188067": 7,
+        "1794368214764": 8,
+        "1794368210025": 9,
+        "1794368229249": 10,
+        "1794368236819": 11,
+        "1794368241309": 12,
+        "1794368397498": 13,
+        "1794368254277": 14,
+        "1794368278952": 15,
+        "1794368259321": 16,
+        "1794368311981": 17,
+        "1794368285334": 18,
+        "1794368302491": 19,
+        "1794368414765": 20,
+        "1794368340600": 21,
+        "1794368306813": 22,
         "1794368344549": 23,
         "1794368438812": 24,
         "1794368387371": 25,
