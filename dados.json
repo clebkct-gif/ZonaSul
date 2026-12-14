@@ -1,6 +1,6 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-14T14:59:13.675Z",
+  "dataExportacao": "2026-12-14T15:26:02.639Z",
   "jogadores": [
     {
       "id": 1794368145937,
@@ -15,6 +15,18 @@
       "status": "ativo"
     },
     {
+      "id": 1794368177983,
+      "nome": "Gabriel",
+      "jogos": 29,
+      "vitorias": 17,
+      "ptsGanhos": 136,
+      "ptsPerdidos": 119,
+      "pontosTotais": 1370,
+      "variacaoSemana": 40,
+      "posAnt": 2,
+      "status": "ativo"
+    },
+    {
       "id": 1794368160428,
       "nome": "Wallace",
       "jogos": 17,
@@ -24,18 +36,6 @@
       "pontosTotais": 1335,
       "variacaoSemana": 0,
       "posAnt": 3,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368177983,
-      "nome": "Gabriel",
-      "jogos": 27,
-      "vitorias": 16,
-      "ptsGanhos": 128,
-      "ptsPerdidos": 109,
-      "pontosTotais": 1330,
-      "variacaoSemana": 0,
-      "posAnt": 2,
       "status": "ativo"
     },
     {
@@ -53,24 +53,24 @@
     {
       "id": 1794368201921,
       "nome": "Play",
-      "jogos": 14,
-      "vitorias": 8,
-      "ptsGanhos": 63,
-      "ptsPerdidos": 61,
-      "pontosTotais": 890,
-      "variacaoSemana": 0,
+      "jogos": 16,
+      "vitorias": 9,
+      "ptsGanhos": 74,
+      "ptsPerdidos": 70,
+      "pontosTotais": 930,
+      "variacaoSemana": 40,
       "posAnt": 5,
       "status": "ativo"
     },
     {
       "id": 1794368183847,
       "nome": "Samira",
-      "jogos": 19,
-      "vitorias": 6,
-      "ptsGanhos": 72,
-      "ptsPerdidos": 95,
-      "pontosTotais": 810,
-      "variacaoSemana": 0,
+      "jogos": 21,
+      "vitorias": 7,
+      "ptsGanhos": 83,
+      "ptsPerdidos": 106,
+      "pontosTotais": 850,
+      "variacaoSemana": 40,
       "posAnt": 6,
       "status": "ativo"
     },
@@ -364,6 +364,42 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#100",
+      "data": "14/12",
+      "vencedor": "Samira",
+      "vencedorId": 1794368183847,
+      "ptsGanhos": 50,
+      "perdedor": "Play",
+      "perdedorId": 1794368201921,
+      "ptsPerdidos": -10,
+      "placar": "7x5",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#99",
+      "data": "14/12",
+      "vencedor": "Play",
+      "vencedorId": 1794368201921,
+      "ptsGanhos": 50,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -10,
+      "placar": "6x2",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#98",
+      "data": "14/12",
+      "vencedor": "Gabriel",
+      "vencedorId": 1794368177983,
+      "ptsGanhos": 50,
+      "perdedor": "Samira",
+      "perdedorId": 1794368183847,
+      "ptsPerdidos": -10,
+      "placar": "6x4",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#97",
       "data": "13/12",
@@ -1529,7 +1565,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 98,
+  "contadorJogos": 101,
   "semanaRef": "2026-12-14",
   "temporada": "2026",
   "regras": {
@@ -1556,8 +1592,8 @@
   },
   "ordem": [
     1794368145937,
-    1794368160428,
     1794368177983,
+    1794368160428,
     1794368153255,
     1794368201921,
     1794368183847,
