@@ -1,6 +1,6 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-14T15:26:02.639Z",
+  "dataExportacao": "2026-12-15T14:31:22.228Z",
   "jogadores": [
     {
       "id": 1794368145937,
@@ -159,6 +159,18 @@
       "status": "ativo"
     },
     {
+      "id": 1794368278952,
+      "nome": "Jenny",
+      "jogos": 2,
+      "vitorias": 2,
+      "ptsGanhos": 8,
+      "ptsPerdidos": 4,
+      "pontosTotais": 210,
+      "variacaoSemana": 30,
+      "posAnt": 15,
+      "status": "ativo"
+    },
+    {
       "id": 1794368254277,
       "nome": "Gil",
       "jogos": 0,
@@ -168,18 +180,6 @@
       "pontosTotais": 210,
       "variacaoSemana": 0,
       "posAnt": 14,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368278952,
-      "nome": "Jenny",
-      "jogos": 1,
-      "vitorias": 1,
-      "ptsGanhos": 4,
-      "ptsPerdidos": 2,
-      "pontosTotais": 180,
-      "variacaoSemana": 0,
-      "posAnt": 15,
       "status": "ativo"
     },
     {
@@ -197,12 +197,12 @@
     {
       "id": 1794368259321,
       "nome": "Mateus",
-      "jogos": 15,
+      "jogos": 16,
       "vitorias": 3,
-      "ptsGanhos": 45,
-      "ptsPerdidos": 71,
-      "pontosTotais": 170,
-      "variacaoSemana": 0,
+      "ptsGanhos": 47,
+      "ptsPerdidos": 75,
+      "pontosTotais": 165,
+      "variacaoSemana": -5,
       "posAnt": 16,
       "status": "ativo"
     },
@@ -364,6 +364,18 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#101",
+      "data": "15/12",
+      "vencedor": "Jenny",
+      "vencedorId": 1794368278952,
+      "ptsGanhos": 30,
+      "perdedor": "Mateus",
+      "perdedorId": 1794368259321,
+      "ptsPerdidos": -5,
+      "placar": "4x2",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#100",
       "data": "14/12",
@@ -1565,7 +1577,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 101,
+  "contadorJogos": 102,
   "semanaRef": "2026-12-14",
   "temporada": "2026",
   "regras": {
@@ -1604,8 +1616,8 @@
     1794368236819,
     1794368241309,
     1794368397498,
-    1794368254277,
     1794368278952,
+    1794368254277,
     1794368302491,
     1794368259321,
     1794368311981,
