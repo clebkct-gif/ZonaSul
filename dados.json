@@ -1,6 +1,6 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-17T03:34:29.209Z",
+  "dataExportacao": "2026-12-17T13:00:17.332Z",
   "jogadores": [
     {
       "id": 1794368145937,
@@ -65,12 +65,12 @@
     {
       "id": 1794368183847,
       "nome": "Samira",
-      "jogos": 22,
-      "vitorias": 8,
-      "ptsGanhos": 87,
-      "ptsPerdidos": 109,
-      "pontosTotais": 880,
-      "variacaoSemana": 70,
+      "jogos": 21,
+      "vitorias": 7,
+      "ptsGanhos": 83,
+      "ptsPerdidos": 106,
+      "pontosTotais": 850,
+      "variacaoSemana": 40,
       "posAnt": 6,
       "status": "ativo"
     },
@@ -195,6 +195,18 @@
       "status": "ativo"
     },
     {
+      "id": 1794368311981,
+      "nome": "Melissa",
+      "jogos": 9,
+      "vitorias": 4,
+      "ptsGanhos": 25,
+      "ptsPerdidos": 33,
+      "pontosTotais": 155,
+      "variacaoSemana": 0,
+      "posAnt": 17,
+      "status": "ativo"
+    },
+    {
       "id": 1794368259321,
       "nome": "Mateus",
       "jogos": 17,
@@ -216,18 +228,6 @@
       "pontosTotais": 150,
       "variacaoSemana": 0,
       "posAnt": 18,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368311981,
-      "nome": "Melissa",
-      "jogos": 10,
-      "vitorias": 4,
-      "ptsGanhos": 28,
-      "ptsPerdidos": 37,
-      "pontosTotais": 150,
-      "variacaoSemana": -5,
-      "posAnt": 17,
       "status": "ativo"
     },
     {
@@ -365,7 +365,7 @@
   ],
   "historicoJogos": [
     {
-      "idJogo": "#108",
+      "idJogo": "#107",
       "data": "16/12",
       "vencedor": "Gabriel",
       "vencedorId": 1794368177983,
@@ -374,18 +374,6 @@
       "perdedorId": 1794368160428,
       "ptsPerdidos": -10,
       "placar": "6x4",
-      "isSemanaAtual": true
-    },
-    {
-      "idJogo": "#107",
-      "data": "16/12",
-      "vencedor": "Samira",
-      "vencedorId": 1794368183847,
-      "ptsGanhos": 30,
-      "perdedor": "Melissa",
-      "perdedorId": 1794368311981,
-      "ptsPerdidos": -5,
-      "placar": "4x3",
       "isSemanaAtual": true
     },
     {
@@ -1661,7 +1649,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 109,
+  "contadorJogos": 108,
   "semanaRef": "2026-12-14",
   "temporada": "2026",
   "regras": {
@@ -1703,9 +1691,9 @@
     1794368278952,
     1794368254277,
     1794368302491,
+    1794368311981,
     1794368259321,
     1794368285334,
-    1794368311981,
     1794368414765,
     1794368340600,
     1794368306813,
