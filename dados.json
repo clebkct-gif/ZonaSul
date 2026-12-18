@@ -1,6 +1,6 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-17T13:00:17.332Z",
+  "dataExportacao": "2026-12-18T15:35:42.040Z",
   "jogadores": [
     {
       "id": 1794368145937,
@@ -17,12 +17,12 @@
     {
       "id": 1794368177983,
       "nome": "Gabriel",
-      "jogos": 31,
+      "jogos": 32,
       "vitorias": 18,
-      "ptsGanhos": 145,
-      "ptsPerdidos": 127,
-      "pontosTotais": 1415,
-      "variacaoSemana": 85,
+      "ptsGanhos": 150,
+      "ptsPerdidos": 134,
+      "pontosTotais": 1405,
+      "variacaoSemana": 75,
       "posAnt": 2,
       "status": "ativo"
     },
@@ -159,14 +159,26 @@
       "status": "ativo"
     },
     {
+      "id": 1794368302491,
+      "nome": "Sandro",
+      "jogos": 9,
+      "vitorias": 4,
+      "ptsGanhos": 31,
+      "ptsPerdidos": 35,
+      "pontosTotais": 250,
+      "variacaoSemana": 70,
+      "posAnt": 19,
+      "status": "ativo"
+    },
+    {
       "id": 1794368278952,
       "nome": "Jenny",
-      "jogos": 2,
-      "vitorias": 2,
-      "ptsGanhos": 8,
-      "ptsPerdidos": 4,
-      "pontosTotais": 210,
-      "variacaoSemana": 30,
+      "jogos": 3,
+      "vitorias": 3,
+      "ptsGanhos": 12,
+      "ptsPerdidos": 5,
+      "pontosTotais": 240,
+      "variacaoSemana": 60,
       "posAnt": 15,
       "status": "ativo"
     },
@@ -180,30 +192,6 @@
       "pontosTotais": 210,
       "variacaoSemana": 0,
       "posAnt": 14,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368302491,
-      "nome": "Sandro",
-      "jogos": 6,
-      "vitorias": 2,
-      "ptsGanhos": 19,
-      "ptsPerdidos": 25,
-      "pontosTotais": 175,
-      "variacaoSemana": -5,
-      "posAnt": 19,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368311981,
-      "nome": "Melissa",
-      "jogos": 9,
-      "vitorias": 4,
-      "ptsGanhos": 25,
-      "ptsPerdidos": 33,
-      "pontosTotais": 155,
-      "variacaoSemana": 0,
-      "posAnt": 17,
       "status": "ativo"
     },
     {
@@ -228,6 +216,18 @@
       "pontosTotais": 150,
       "variacaoSemana": 0,
       "posAnt": 18,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368311981,
+      "nome": "Melissa",
+      "jogos": 10,
+      "vitorias": 4,
+      "ptsGanhos": 26,
+      "ptsPerdidos": 37,
+      "pontosTotais": 150,
+      "variacaoSemana": -5,
+      "posAnt": 17,
       "status": "ativo"
     },
     {
@@ -364,6 +364,42 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#110",
+      "data": "17/12",
+      "vencedor": "Sandro",
+      "vencedorId": 1794368302491,
+      "ptsGanhos": 30,
+      "perdedor": "Melissa",
+      "perdedorId": 1794368311981,
+      "ptsPerdidos": -5,
+      "placar": "4x1",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#109",
+      "data": "17/12",
+      "vencedor": "Jenny",
+      "vencedorId": 1794368278952,
+      "ptsGanhos": 30,
+      "perdedor": "Sandro",
+      "perdedorId": 1794368302491,
+      "ptsPerdidos": -5,
+      "placar": "4x1",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#108",
+      "data": "17/12",
+      "vencedor": "Sandro",
+      "vencedorId": 1794368302491,
+      "ptsGanhos": 50,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -10,
+      "placar": "7x5",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#107",
       "data": "16/12",
@@ -1649,7 +1685,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 108,
+  "contadorJogos": 111,
   "semanaRef": "2026-12-14",
   "temporada": "2026",
   "regras": {
@@ -1688,12 +1724,12 @@
     1794368236819,
     1794368241309,
     1794368397498,
+    1794368302491,
     1794368278952,
     1794368254277,
-    1794368302491,
-    1794368311981,
     1794368259321,
     1794368285334,
+    1794368311981,
     1794368414765,
     1794368340600,
     1794368306813,
