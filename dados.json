@@ -1,16 +1,16 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-18T15:35:42.040Z",
+  "dataExportacao": "2026-12-19T02:34:32.874Z",
   "jogadores": [
     {
       "id": 1794368145937,
       "nome": "Abraão",
-      "jogos": 24,
-      "vitorias": 17,
-      "ptsGanhos": 100,
-      "ptsPerdidos": 70,
-      "pontosTotais": 1655,
-      "variacaoSemana": 110,
+      "jogos": 25,
+      "vitorias": 18,
+      "ptsGanhos": 106,
+      "ptsPerdidos": 72,
+      "pontosTotais": 1705,
+      "variacaoSemana": 160,
       "posAnt": 1,
       "status": "ativo"
     },
@@ -53,12 +53,12 @@
     {
       "id": 1794368201921,
       "nome": "Play",
-      "jogos": 17,
+      "jogos": 18,
       "vitorias": 9,
-      "ptsGanhos": 75,
-      "ptsPerdidos": 74,
-      "pontosTotais": 925,
-      "variacaoSemana": 35,
+      "ptsGanhos": 77,
+      "ptsPerdidos": 80,
+      "pontosTotais": 915,
+      "variacaoSemana": 25,
       "posAnt": 5,
       "status": "ativo"
     },
@@ -364,6 +364,18 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#111",
+      "data": "18/12",
+      "vencedor": "Abraão",
+      "vencedorId": 1794368145937,
+      "ptsGanhos": 50,
+      "perdedor": "Play",
+      "perdedorId": 1794368201921,
+      "ptsPerdidos": -10,
+      "placar": "6x2",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#110",
       "data": "17/12",
@@ -1685,7 +1697,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 111,
+  "contadorJogos": 112,
   "semanaRef": "2026-12-14",
   "temporada": "2026",
   "regras": {
