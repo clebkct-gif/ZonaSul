@@ -1,15 +1,15 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-21T11:24:11.022Z",
+  "dataExportacao": "2026-12-22T14:27:49.230Z",
   "jogadores": [
     {
       "id": 1794368145937,
       "nome": "Abraão",
-      "jogos": 25,
+      "jogos": 26,
       "vitorias": 18,
-      "ptsGanhos": 106,
-      "ptsPerdidos": 72,
-      "pontosTotais": 1705,
+      "ptsGanhos": 109,
+      "ptsPerdidos": 78,
+      "pontosTotais": 1695,
       "variacaoSemana": 0,
       "posAnt": 1,
       "status": "ativo"
@@ -27,6 +27,18 @@
       "status": "ativo"
     },
     {
+      "id": 1794368160428,
+      "nome": "Wallace",
+      "jogos": 20,
+      "vitorias": 13,
+      "ptsGanhos": 93,
+      "ptsPerdidos": 74,
+      "pontosTotais": 1370,
+      "variacaoSemana": 0,
+      "posAnt": 3,
+      "status": "ativo"
+    },
+    {
       "id": 1794368153255,
       "nome": "Edian",
       "jogos": 15,
@@ -36,18 +48,6 @@
       "pontosTotais": 1325,
       "variacaoSemana": 0,
       "posAnt": 4,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368160428,
-      "nome": "Wallace",
-      "jogos": 19,
-      "vitorias": 12,
-      "ptsGanhos": 87,
-      "ptsPerdidos": 71,
-      "pontosTotais": 1320,
-      "variacaoSemana": 0,
-      "posAnt": 3,
       "status": "ativo"
     },
     {
@@ -364,6 +364,18 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#114",
+      "data": "20/12",
+      "vencedor": "Wallace",
+      "vencedorId": 1794368160428,
+      "ptsGanhos": 50,
+      "perdedor": "Abraão",
+      "perdedorId": 1794368145937,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": false
+    },
     {
       "idJogo": "#113",
       "data": "20/12",
@@ -1721,7 +1733,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 114,
+  "contadorJogos": 115,
   "semanaRef": "2026-12-21",
   "temporada": "2026",
   "regras": {
@@ -1749,8 +1761,8 @@
   "ordem": [
     1794368145937,
     1794368177983,
-    1794368153255,
     1794368160428,
+    1794368153255,
     1794368201921,
     1794368183847,
     1794368188067,
