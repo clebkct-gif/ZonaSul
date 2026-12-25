@@ -1,28 +1,28 @@
 {
   "v": "2026.1",
-  "dataExportacao": "2026-12-22T15:00:36.304Z",
+  "dataExportacao": "2026-12-25T12:33:18.081Z",
   "jogadores": [
     {
       "id": 1794368145937,
       "nome": "Abraão",
-      "jogos": 28,
-      "vitorias": 20,
-      "ptsGanhos": 121,
-      "ptsPerdidos": 81,
-      "pontosTotais": 1795,
-      "variacaoSemana": 90,
+      "jogos": 30,
+      "vitorias": 21,
+      "ptsGanhos": 130,
+      "ptsPerdidos": 88,
+      "pontosTotais": 1840,
+      "variacaoSemana": 135,
       "posAnt": 1,
       "status": "ativo"
     },
     {
       "id": 1794368177983,
       "nome": "Gabriel",
-      "jogos": 34,
-      "vitorias": 19,
-      "ptsGanhos": 158,
-      "ptsPerdidos": 142,
-      "pontosTotais": 1450,
-      "variacaoSemana": 50,
+      "jogos": 35,
+      "vitorias": 20,
+      "ptsGanhos": 162,
+      "ptsPerdidos": 145,
+      "pontosTotais": 1480,
+      "variacaoSemana": 80,
       "posAnt": 2,
       "status": "ativo"
     },
@@ -159,18 +159,6 @@
       "status": "ativo"
     },
     {
-      "id": 1794368278952,
-      "nome": "Jenny",
-      "jogos": 3,
-      "vitorias": 3,
-      "ptsGanhos": 12,
-      "ptsPerdidos": 5,
-      "pontosTotais": 240,
-      "variacaoSemana": 0,
-      "posAnt": 15,
-      "status": "ativo"
-    },
-    {
       "id": 1794368302491,
       "nome": "Sandro",
       "jogos": 10,
@@ -180,6 +168,18 @@
       "pontosTotais": 240,
       "variacaoSemana": -10,
       "posAnt": 14,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368278952,
+      "nome": "Jenny",
+      "jogos": 4,
+      "vitorias": 3,
+      "ptsGanhos": 15,
+      "ptsPerdidos": 11,
+      "pontosTotais": 230,
+      "variacaoSemana": -10,
+      "posAnt": 15,
       "status": "ativo"
     },
     {
@@ -364,6 +364,30 @@
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#120",
+      "data": "25/12",
+      "vencedor": "Abraão",
+      "vencedorId": 1794368145937,
+      "ptsGanhos": 50,
+      "perdedor": "Jenny",
+      "perdedorId": 1794368278952,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#119",
+      "data": "25/12",
+      "vencedor": "Gabriel",
+      "vencedorId": 1794368177983,
+      "ptsGanhos": 30,
+      "perdedor": "Abraão",
+      "perdedorId": 1794368145937,
+      "ptsPerdidos": -5,
+      "placar": "4x3",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#118",
       "data": "22/12",
@@ -1781,7 +1805,7 @@
       "isSemanaAtual": false
     }
   ],
-  "contadorJogos": 119,
+  "contadorJogos": 121,
   "semanaRef": "2026-12-21",
   "temporada": "2026",
   "regras": {
@@ -1820,8 +1844,8 @@
     1794368236819,
     1794368241309,
     1794368397498,
-    1794368278952,
     1794368302491,
+    1794368278952,
     1794368254277,
     1794368259321,
     1794368285334,
