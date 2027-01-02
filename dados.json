@@ -1,6 +1,6 @@
 {
   "v": "2027.1",
-  "dataExportacao": "2027-01-02T03:47:16.141Z",
+  "dataExportacao": "2027-01-02T11:44:38.968Z",
   "jogadores": [
     {
       "id": 1794368153255,
@@ -171,6 +171,18 @@
       "status": "ativo"
     },
     {
+      "id": 1794368311981,
+      "nome": "João Paulo",
+      "jogos": 0,
+      "vitorias": 0,
+      "ptsGanhos": 0,
+      "ptsPerdidos": 0,
+      "pontosTotais": 0,
+      "variacaoSemana": 0,
+      "posAnt": null,
+      "status": "ativo"
+    },
+    {
       "id": 1794368285334,
       "nome": "Joaquim",
       "jogos": 0,
@@ -221,18 +233,6 @@
     {
       "id": 1794368259321,
       "nome": "Mateus",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 0,
-      "variacaoSemana": 0,
-      "posAnt": null,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368311981,
-      "nome": "Melissa",
       "jogos": 0,
       "vitorias": 0,
       "ptsGanhos": 0,
@@ -488,12 +488,12 @@
     1794368433954,
     1794368340600,
     1794368278952,
+    1794368311981,
     1794368285334,
     1794368397498,
     1794368306813,
     1794368427648,
     1794368259321,
-    1794368311981,
     1794368392875,
     1794368414765,
     1794368201921,
