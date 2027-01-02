@@ -1,7 +1,43 @@
 {
   "v": "2027.1",
-  "dataExportacao": "2027-01-01T23:04:44.465Z",
+  "dataExportacao": "2027-01-02T03:47:16.141Z",
   "jogadores": [
+    {
+      "id": 1794368153255,
+      "nome": "Edian",
+      "jogos": 4,
+      "vitorias": 4,
+      "ptsGanhos": 22,
+      "ptsPerdidos": 9,
+      "pontosTotais": 220,
+      "variacaoSemana": 220,
+      "posAnt": null,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368177983,
+      "nome": "Gabriel",
+      "jogos": 4,
+      "vitorias": 2,
+      "ptsGanhos": 15,
+      "ptsPerdidos": 16,
+      "pontosTotais": 105,
+      "variacaoSemana": 105,
+      "posAnt": null,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368241309,
+      "nome": "Manoel",
+      "jogos": 2,
+      "vitorias": 1,
+      "ptsGanhos": 8,
+      "ptsPerdidos": 8,
+      "pontosTotais": 50,
+      "variacaoSemana": 50,
+      "posAnt": null,
+      "status": "ativo"
+    },
     {
       "id": 1794368145937,
       "nome": "Abraão",
@@ -87,18 +123,6 @@
       "status": "ativo"
     },
     {
-      "id": 1794368153255,
-      "nome": "Edian",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 0,
-      "variacaoSemana": 0,
-      "posAnt": null,
-      "status": "ativo"
-    },
-    {
       "id": 1794368422237,
       "nome": "Fernando",
       "jogos": 0,
@@ -111,32 +135,8 @@
       "status": "ativo"
     },
     {
-      "id": 1794368177983,
-      "nome": "Gabriel",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 0,
-      "variacaoSemana": 0,
-      "posAnt": null,
-      "status": "ativo"
-    },
-    {
       "id": 1794368433954,
       "nome": "Geísa",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 0,
-      "variacaoSemana": 0,
-      "posAnt": null,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368254277,
-      "nome": "Gil",
       "jogos": 0,
       "vitorias": 0,
       "ptsGanhos": 0,
@@ -219,18 +219,6 @@
       "status": "ativo"
     },
     {
-      "id": 1794368241309,
-      "nome": "Manoel",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 0,
-      "variacaoSemana": 0,
-      "posAnt": null,
-      "status": "ativo"
-    },
-    {
       "id": 1794368259321,
       "nome": "Mateus",
       "jogos": 0,
@@ -245,18 +233,6 @@
     {
       "id": 1794368311981,
       "nome": "Melissa",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 0,
-      "variacaoSemana": 0,
-      "posAnt": null,
-      "status": "ativo"
-    },
-    {
-      "id": 1796146749977,
-      "nome": "Noel",
       "jogos": 0,
       "vitorias": 0,
       "ptsGanhos": 0,
@@ -351,8 +327,8 @@
       "status": "ativo"
     },
     {
-      "id": 1794368160428,
-      "nome": "Wallace",
+      "id": 1796146749977,
+      "nome": "Wilon",
       "jogos": 0,
       "vitorias": 0,
       "ptsGanhos": 0,
@@ -361,37 +337,146 @@
       "variacaoSemana": 0,
       "posAnt": null,
       "status": "ativo"
+    },
+    {
+      "id": 1794368254277,
+      "nome": "Gil",
+      "jogos": 2,
+      "vitorias": 0,
+      "ptsGanhos": 6,
+      "ptsPerdidos": 12,
+      "pontosTotais": -20,
+      "variacaoSemana": -20,
+      "posAnt": null,
+      "status": "ativo"
+    },
+    {
+      "id": 1794368160428,
+      "nome": "Wallacy",
+      "jogos": 2,
+      "vitorias": 0,
+      "ptsGanhos": 6,
+      "ptsPerdidos": 12,
+      "pontosTotais": -20,
+      "variacaoSemana": -20,
+      "posAnt": null,
+      "status": "ativo"
     }
   ],
-  "historicoJogos": [],
-  "contadorJogos": 1,
+  "historicoJogos": [
+    {
+      "idJogo": "#07",
+      "data": "02/01",
+      "vencedor": "Edian",
+      "vencedorId": 1794368153255,
+      "ptsGanhos": 60,
+      "perdedor": "Gil",
+      "perdedorId": 1794368254277,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#06",
+      "data": "02/01",
+      "vencedor": "Edian",
+      "vencedorId": 1794368153255,
+      "ptsGanhos": 40,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -5,
+      "placar": "4x1",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#05",
+      "data": "02/01",
+      "vencedor": "Gabriel",
+      "vencedorId": 1794368177983,
+      "ptsGanhos": 60,
+      "perdedor": "Gil",
+      "perdedorId": 1794368254277,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#04",
+      "data": "02/01",
+      "vencedor": "Edian",
+      "vencedorId": 1794368153255,
+      "ptsGanhos": 60,
+      "perdedor": "Manoel",
+      "perdedorId": 1794368241309,
+      "ptsPerdidos": -10,
+      "placar": "6x2",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#03",
+      "data": "02/01",
+      "vencedor": "Gabriel",
+      "vencedorId": 1794368177983,
+      "ptsGanhos": 60,
+      "perdedor": "Wallacy",
+      "perdedorId": 1794368160428,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#02",
+      "data": "02/01",
+      "vencedor": "Edian",
+      "vencedorId": 1794368153255,
+      "ptsGanhos": 60,
+      "perdedor": "Wallacy",
+      "perdedorId": 1794368160428,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#01",
+      "data": "02/01",
+      "vencedor": "Manoel",
+      "vencedorId": 1794368241309,
+      "ptsGanhos": 60,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -10,
+      "placar": "6x2",
+      "isSemanaAtual": true
+    }
+  ],
+  "contadorJogos": 8,
   "semanaRef": "2026-12-28",
   "temporada": "2027",
   "regras": {
     "3": {
-      "vencedor": 25,
-      "perdedor": -5
+      "vencedor": 30,
+      "perdedor": -5,
+      "bonusZero": 3
     },
     "4": {
-      "vencedor": 30,
+      "vencedor": 40,
       "perdedor": -5,
       "bonusZero": 4
     },
-    "5": {
-      "vencedor": 30,
-      "perdedor": -5
-    },
     "6": {
-      "vencedor": 50,
+      "vencedor": 60,
       "perdedor": -10,
       "bonusZero": 6
     },
     "7": {
-      "vencedor": 50,
+      "vencedor": 60,
       "perdedor": -10
     }
   },
   "ordem": [
+    1794368153255,
+    1794368177983,
+    1794368241309,
     1794368145937,
     1794368344549,
     1794368229249,
@@ -399,21 +484,16 @@
     1794368214764,
     1794368387371,
     1794368438812,
-    1794368153255,
     1794368422237,
-    1794368177983,
     1794368433954,
-    1794368254277,
     1794368340600,
     1794368278952,
     1794368285334,
     1794368397498,
     1794368306813,
     1794368427648,
-    1794368241309,
     1794368259321,
     1794368311981,
-    1796146749977,
     1794368392875,
     1794368414765,
     1794368201921,
@@ -421,6 +501,8 @@
     1794368210025,
     1794368183847,
     1794368302491,
+    1796146749977,
+    1794368254277,
     1794368160428
   ],
   "hallDaFama": [],
