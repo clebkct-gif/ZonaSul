@@ -1,6 +1,6 @@
 {
   "v": "2027.1",
-  "dataExportacao": "2027-01-02T11:44:38.968Z",
+  "dataExportacao": "2027-01-02T16:57:56.862Z",
   "jogadores": [
     {
       "id": 1794368153255,
@@ -15,26 +15,38 @@
       "status": "ativo"
     },
     {
+      "id": 1794368201921,
+      "nome": "Play",
+      "jogos": 3,
+      "vitorias": 3,
+      "ptsGanhos": 19,
+      "ptsPerdidos": 12,
+      "pontosTotais": 180,
+      "variacaoSemana": 180,
+      "posAnt": null,
+      "status": "ativo"
+    },
+    {
       "id": 1794368177983,
       "nome": "Gabriel",
-      "jogos": 4,
-      "vitorias": 2,
-      "ptsGanhos": 15,
-      "ptsPerdidos": 16,
-      "pontosTotais": 105,
-      "variacaoSemana": 105,
+      "jogos": 6,
+      "vitorias": 3,
+      "ptsGanhos": 25,
+      "ptsPerdidos": 23,
+      "pontosTotais": 155,
+      "variacaoSemana": 155,
       "posAnt": null,
       "status": "ativo"
     },
     {
       "id": 1794368241309,
       "nome": "Manoel",
-      "jogos": 2,
-      "vitorias": 1,
-      "ptsGanhos": 8,
-      "ptsPerdidos": 8,
-      "pontosTotais": 50,
-      "variacaoSemana": 50,
+      "jogos": 4,
+      "vitorias": 2,
+      "ptsGanhos": 20,
+      "ptsPerdidos": 18,
+      "pontosTotais": 100,
+      "variacaoSemana": 100,
       "posAnt": null,
       "status": "ativo"
     },
@@ -267,18 +279,6 @@
       "status": "ativo"
     },
     {
-      "id": 1794368201921,
-      "nome": "Play",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 0,
-      "variacaoSemana": 0,
-      "posAnt": null,
-      "status": "ativo"
-    },
-    {
       "id": 1794368236819,
       "nome": "Rafael",
       "jogos": 0,
@@ -293,18 +293,6 @@
     {
       "id": 1794368210025,
       "nome": "Reginaldo",
-      "jogos": 0,
-      "vitorias": 0,
-      "ptsGanhos": 0,
-      "ptsPerdidos": 0,
-      "pontosTotais": 0,
-      "variacaoSemana": 0,
-      "posAnt": null,
-      "status": "ativo"
-    },
-    {
-      "id": 1794368183847,
-      "nome": "Samira",
       "jogos": 0,
       "vitorias": 0,
       "ptsGanhos": 0,
@@ -361,9 +349,81 @@
       "variacaoSemana": -20,
       "posAnt": null,
       "status": "ativo"
+    },
+    {
+      "id": 1794368183847,
+      "nome": "Samira",
+      "jogos": 3,
+      "vitorias": 0,
+      "ptsGanhos": 6,
+      "ptsPerdidos": 18,
+      "pontosTotais": -30,
+      "variacaoSemana": -30,
+      "posAnt": null,
+      "status": "ativo"
     }
   ],
   "historicoJogos": [
+    {
+      "idJogo": "#12",
+      "data": "02/01",
+      "vencedor": "Play",
+      "vencedorId": 1794368201921,
+      "ptsGanhos": 60,
+      "perdedor": "Samira",
+      "perdedorId": 1794368183847,
+      "ptsPerdidos": -10,
+      "placar": "6x2",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#11",
+      "data": "02/01",
+      "vencedor": "Play",
+      "vencedorId": 1794368201921,
+      "ptsGanhos": 60,
+      "perdedor": "Manoel",
+      "perdedorId": 1794368241309,
+      "ptsPerdidos": -10,
+      "placar": "7x6",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#10",
+      "data": "02/01",
+      "vencedor": "Gabriel",
+      "vencedorId": 1794368177983,
+      "ptsGanhos": 60,
+      "perdedor": "Samira",
+      "perdedorId": 1794368183847,
+      "ptsPerdidos": -10,
+      "placar": "6x1",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#09",
+      "data": "02/01",
+      "vencedor": "Manoel",
+      "vencedorId": 1794368241309,
+      "ptsGanhos": 60,
+      "perdedor": "Samira",
+      "perdedorId": 1794368183847,
+      "ptsPerdidos": -10,
+      "placar": "6x3",
+      "isSemanaAtual": true
+    },
+    {
+      "idJogo": "#08",
+      "data": "02/01",
+      "vencedor": "Play",
+      "vencedorId": 1794368201921,
+      "ptsGanhos": 60,
+      "perdedor": "Gabriel",
+      "perdedorId": 1794368177983,
+      "ptsPerdidos": -10,
+      "placar": "6x4",
+      "isSemanaAtual": true
+    },
     {
       "idJogo": "#07",
       "data": "02/01",
@@ -449,7 +509,7 @@
       "isSemanaAtual": true
     }
   ],
-  "contadorJogos": 8,
+  "contadorJogos": 13,
   "semanaRef": "2026-12-28",
   "temporada": "2027",
   "regras": {
@@ -475,6 +535,7 @@
   },
   "ordem": [
     1794368153255,
+    1794368201921,
     1794368177983,
     1794368241309,
     1794368145937,
@@ -496,14 +557,13 @@
     1794368259321,
     1794368392875,
     1794368414765,
-    1794368201921,
     1794368236819,
     1794368210025,
-    1794368183847,
     1794368302491,
     1796146749977,
     1794368254277,
-    1794368160428
+    1794368160428,
+    1794368183847
   ],
   "hallDaFama": [],
   "historicoPosicoes": []
